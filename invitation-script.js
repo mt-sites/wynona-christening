@@ -14,7 +14,7 @@ var INVITE={
   attire:'Casual clothes with a touch of pastel colors.',
   closing:'With love, the family of Wynona Alexie S. Malapit',
   musicVolume:0.12,      /* background music when no one is speaking (0 to 1) */
-  musicUnderVoice:0.04   /* background music while the voice-over speaks (0 to 1) */
+  musicUnderVoice:0.02   /* background music while the voice-over speaks (0 to 1) */
 };
 
 
