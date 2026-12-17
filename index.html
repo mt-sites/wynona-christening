@@ -10,11 +10,11 @@
 <meta property="og:title" content="You’re invited! Christening of Wynona Alexie">
 <meta property="og:description" content="Monday, December 28, 2026 · St. Dominic of Guzman Parish, Nabua, Camarines Sur · Reception at Soroan Residence, La Purisima Zone 5">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:image" content="christening-preview1.jpg">
+<meta property="og:image" content="christening-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="You’re invited to the christening of Wynona Alexie, Monday, December 28, 2026, St. Dominic of Guzman Parish, Nabua, Camarines Sur">
-<meta name="twitter:image" content="christening-preview1.jpg">
+<meta name="twitter:image" content="christening-preview.jpg">
 <meta name="twitter:title" content="You’re invited! Christening of Wynona Alexie">
 <meta name="twitter:description" content="Monday, December 28, 2026 · St. Dominic of Guzman Parish, Nabua, Camarines Sur">
 <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:wght@400;600&display=swap" rel="stylesheet">
@@ -82,12 +82,13 @@ body{background:var(--page);display:flex;justify-content:center;font-family:'Lor
 .on .gods p{animation:fade .7s calc(var(--i)*.35s + var(--d,0s)) both}
 .sw{display:flex;justify-content:center;gap:2cqw}
 .sw i{width:max(18px,5cqw);height:max(18px,5cqw);border-radius:50%;opacity:0}
-.on .sw i{animation:pop .5s calc(var(--i)*.15s + 5.2s) both}
+.on .sw i{animation:pop .5s calc(var(--i)*.15s + 10s) both}
 .hp{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;width:100%;font-size:max(12px,3.1cqw);line-height:1.3;color:#b8566f}
 .hp svg{width:max(36px,11cqw);display:block;margin:0 auto 1cqw}
-.hp div{opacity:0}.on .hp div{animation:pop .6s calc(var(--i)*.3s + 8s) both}
+.hp div{opacity:0}.on .hp div{animation:pop .6s var(--d) both}
 .note{font-size:max(12px,3cqw);color:#a56a6a;opacity:0}
 .on .note{animation:fade 1s 7s both}
+.btns{display:flex;gap:2cqw;pointer-events:none}
 .vbtn{pointer-events:auto;border:0;border-radius:6cqw;padding:max(6px,1.6cqw) max(12px,3.4cqw);font:600 max(12px,3.1cqw) 'Lora',Georgia,serif;color:#fff;background:#b8566f;box-shadow:0 1cqw 3cqw rgba(160,70,90,.35);cursor:pointer}
 .vbtn[aria-pressed="true"]{background:#8a4b4b}
 .vbtn:focus-visible,.cover:focus-visible{outline:3px solid #8a4b4b;outline-offset:2px}
@@ -142,7 +143,7 @@ var INVITE={
 };
 </script>
 <main class="stage" id="stage">
-<div class="top"><div class="pg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><button class="vbtn" id="vbtn" aria-pressed="false">🎵 Play music</button></div>
+<div class="top"><div class="pg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="btns"><button class="vbtn" id="xbtn" aria-pressed="true">🎙 Voice on</button><button class="vbtn" id="vbtn" aria-pressed="false">🎵 Play music</button></div></div>
 <button class="cover" id="cover" aria-label="Open the invitation"><span class="sm">YOU ARE INVITED TO THE CHRISTENING OF</span><span class="ph"><img id="cvimg" alt=""></span><span class="nm" data-f="name"></span><span class="go">Tap to open 🎵</span></button>
 <button class="nav" id="prev">Previous page</button>
 <button class="nav" id="next">Next page</button>
@@ -150,10 +151,10 @@ var INVITE={
 <section class="scene" aria-label="Welcome" style="padding-top:calc(var(--top) + 21cqw)">
   <svg class="bun" id="bun" viewBox="0 0 400 70" aria-hidden="true"></svg>
   <svg class="fade" viewBox="0 0 120 14" style="width:26cqw;height:auto;--d:.8s" aria-hidden="true"><path d="M2 8c20-10 30 6 56-1M118 8c-20-10-30 6-56-1" stroke="#b8566f" fill="none" stroke-width="1.6"/></svg>
-  <h1 class="s" style="font-size:11.5cqw" data-tf="name" data-t="" data-d="900" data-s="85"></h1>
-  <p class="tx" data-t="invites you to her" data-d="2300"></p>
-  <h2 class="s" style="font-size:10cqw;color:#a8505f" data-t="Christening" data-d="3300" data-s="75"></h2>
-  <p class="tx" data-t="and to celebrate with us!" data-d="4600"></p>
+  <h1 class="s" style="font-size:11.5cqw" data-tf="name" data-t="" data-d="3300" data-s="85"></h1>
+  <p class="tx" data-t="invites you to her" data-d="4700"></p>
+  <h2 class="s" style="font-size:10cqw;color:#a8505f" data-t="Christening" data-d="5600" data-s="75"></h2>
+  <p class="tx" data-t="and to celebrate with us!" data-d="6700"></p>
   <div class="row"><svg class="inL" style="width:min(24cqw,15dvh);--d:1.8s" viewBox="0 0 40 40" aria-hidden="true"><use href="#ck"/></svg><div class="arch inR" style="height:min(56cqw,32dvh);aspect-ratio:3/4;--d:1.6s"><img src="assets/welcome-7months.jpg" alt="Baby Wynona smiling in a green bonnet"></div></div>
 </section>
 
@@ -161,10 +162,10 @@ var INVITE={
   <p class="tx fade" style="--d:.3s">You are invited to</p>
   <div class="arch rise" style="height:min(44cqw,24dvh);aspect-ratio:5/6;--d:.6s"><img src="assets/details-8months.jpg" alt="Wynona at eight months in a strawberry dress"></div>
   <h1 class="s" style="font-size:10cqw" data-tf="name" data-ts="’s" data-t="" data-d="1400" data-s="70"></h1>
-  <p class="rise" style="font-size:max(14px,4cqw);letter-spacing:.3cqw;--d:2.6s">Christening</p>
-  <div class="date pop" style="--d:3.2s"><div data-f="day"></div><div class="mid"><span data-f="mon"></span><b data-f="dd"></b></div><div data-f="time"></div></div>
-  <div class="place rise" style="--d:3.8s"><svg viewBox="0 0 40 40" style="width:max(28px,8cqw);color:#b8566f" aria-hidden="true"><use href="#ch"/></svg><div class="sm">Ceremony</div><div class="s nv" data-f="church"></div><div class="sm" data-f="churchAddr"></div><div class="sm mass" data-f="mass"></div></div>
-  <div class="place rise" style="--d:4.8s"><div class="sm">Reception</div><div class="s nv" data-f="venue"></div><div class="sm" data-f="venueAddr"></div></div>
+  <p class="rise" style="font-size:max(14px,4cqw);letter-spacing:.3cqw;--d:1.9s">Christening</p>
+  <div class="date pop" style="--d:2.8s"><div data-f="day"></div><div class="mid"><span data-f="mon"></span><b data-f="dd"></b></div><div data-f="time"></div></div>
+  <div class="place rise" style="--d:6.3s"><svg viewBox="0 0 40 40" style="width:max(28px,8cqw);color:#b8566f" aria-hidden="true"><use href="#ch"/></svg><div class="sm">Ceremony</div><div class="s nv" data-f="church"></div><div class="sm" data-f="churchAddr"></div><div class="sm mass" data-f="mass"></div></div>
+  <div class="place rise" style="--d:11.8s"><div class="sm">Reception</div><div class="s nv" data-f="venue"></div><div class="sm" data-f="venueAddr"></div></div>
 </section>
 
 <section class="scene wide" aria-label="Ninang and Ninong">
@@ -179,28 +180,28 @@ var INVITE={
 
 <section class="scene" aria-label="Gift, attire and health guide">
   <h2 class="s" style="font-size:9cqw" data-t="Gift Guide" data-d="400" data-s="70"></h2>
-  <p class="tx rise" style="--d:1.4s" data-f="gift1"></p>
-  <p class="tx rise" style="--d:2.4s" data-f="gift2"></p>
-  <h2 class="s" style="font-size:9cqw" data-t="Attire" data-d="3600" data-s="80"></h2>
-  <p class="tx rise" style="--d:4.4s" data-f="attire"></p>
+  <p class="tx rise" style="--d:.7s" data-f="gift1"></p>
+  <p class="tx rise" style="--d:4.8s" data-f="gift2"></p>
+  <h2 class="s" style="font-size:9cqw" data-t="Attire" data-d="8600" data-s="80"></h2>
+  <p class="tx rise" style="--d:9.2s" data-f="attire"></p>
   <div class="sw"><i style="--i:0;background:#e08a9b"></i><i style="--i:1;background:#eba3ad"></i><i style="--i:2;background:#f1bcc2"></i><i style="--i:3;background:#cdbfa8"></i><i style="--i:4;background:#f3d99b"></i></div>
-  <h2 class="s" style="font-size:9cqw" data-t="Health Protocols" data-d="6200" data-s="55"></h2>
+  <h2 class="s" style="font-size:9cqw" data-t="Health Protocols" data-d="13300" data-s="55"></h2>
   <div class="hp">
-    <div style="--i:0"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#ns"/></svg>No smoking &amp; vaping</div>
-    <div style="--i:1"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#hd"/></svg>Always sanitize your hands</div>
-    <div style="--i:2"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#nk"/></svg>No kissing Wynona</div>
+    <div style="--i:0;--d:15s"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#ns"/></svg>No smoking &amp; vaping</div>
+    <div style="--i:1;--d:17.2s"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#hd"/></svg>Always sanitize your hands</div>
+    <div style="--i:2;--d:18.8s"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#nk"/></svg>No kissing Wynona</div>
   </div>
   <div class="row" aria-hidden="true">
-    <span class="pop" style="width:max(34px,11cqw);color:#e9a9b2;--d:8.8s"><i class="gf" style="display:block"><svg viewBox="0 0 40 40"><use href="#gf"/></svg></i></span>
-    <span class="pop" style="width:max(30px,9cqw);color:#a9c3a6;--d:9s"><i class="gf" style="display:block"><svg viewBox="0 0 40 40"><use href="#gf"/></svg></i></span>
-    <span class="pop" style="width:max(32px,10cqw);color:#f0c2a8;--d:9.2s"><i class="gf" style="display:block"><svg viewBox="0 0 40 40"><use href="#gf"/></svg></i></span>
+    <span class="pop" style="width:max(34px,11cqw);color:#e9a9b2;--d:19.4s"><i class="gf" style="display:block"><svg viewBox="0 0 40 40"><use href="#gf"/></svg></i></span>
+    <span class="pop" style="width:max(30px,9cqw);color:#a9c3a6;--d:19.6s"><i class="gf" style="display:block"><svg viewBox="0 0 40 40"><use href="#gf"/></svg></i></span>
+    <span class="pop" style="width:max(32px,10cqw);color:#f0c2a8;--d:19.8s"><i class="gf" style="display:block"><svg viewBox="0 0 40 40"><use href="#gf"/></svg></i></span>
   </div>
 </section>
 
 <section class="scene" aria-label="See you there">
-  <h1 class="s" style="font-size:12cqw" data-t="See you there!" data-d="600" data-s="80"></h1>
-  <div class="rnd rise" style="height:min(54cqw,30dvh);aspect-ratio:4/3;border-radius:5cqw;--d:1.6s"><img src="assets/closing-5months.jpg" alt="Wynona at five months laughing beside a teddy bear"></div>
-  <p class="tx fade" style="--d:3s" data-f="closing"></p>
+  <h1 class="s" style="font-size:12cqw" data-t="See you there!" data-d="3500" data-s="80"></h1>
+  <div class="rnd rise" style="height:min(54cqw,30dvh);aspect-ratio:4/3;border-radius:5cqw;--d:.8s"><img src="assets/closing-5months.jpg" alt="Wynona at five months laughing beside a teddy bear"></div>
+  <p class="tx fade" style="--d:5.4s" data-f="closing"></p>
   <p class="note">Tap to watch again</p>
 </section>
 </main>
@@ -213,7 +214,7 @@ fill('ninangList',cfg.ninang,2.4);fill('ninongList',cfg.ninong,2.6);
 [].forEach.call(document.querySelectorAll('[data-tf]'),function(e){e.dataset.t=cfg[e.dataset.tf]+(e.dataset.ts||'')});
 document.querySelectorAll('[data-f]').forEach(function(e){e.textContent=cfg[e.dataset.f]});
 var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var sc=[].slice.call(document.querySelectorAll('.scene')),pg=[].slice.call(document.querySelectorAll('.pg i')),N=sc.length,T=[11000,12000,12000,15000],cur=0,timer;
+var sc=[].slice.call(document.querySelectorAll('.scene')),pg=[].slice.call(document.querySelectorAll('.pg i')),N=sc.length,T=[9200,18600,7200,21100],cur=0,timer;
 /* bunting */
 var cl=['#f4b6c0','#a9c3a6','#f0c2a8','#f4b6c0','#cfd8b8','#f0c2a8'],h='<path d="M0 6Q200 30 400 6" stroke="#b89a96" fill="none"/>';
 for(var i=0;i<8;i++){var x=14+i*48,t=(x+17)/400,y=6+48*t*(1-t);h+='<polygon points="'+x+','+y+' '+(x+34)+','+(y+3)+' '+(x+17)+','+(y+38)+'" fill="'+cl[i%6]+'"/>'}
@@ -245,7 +246,7 @@ function fadeTo(a,v,ms,done){clearInterval(bgFade);var s=a.volume,st=Date.now();
 function ensureBG(){if(!BG){BG=new Audio();BG.loop=true;BG.preload='auto';BG.setAttribute('playsinline','');BG.addEventListener('error',useBuf);BG.src=BGSRC}return BG}
 function watch(){setTimeout(function(){if(bgOn&&!usingBuf&&BG&&BG.currentTime<.2)useBuf()},2500)}
 function startBuf(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){startSynth();return}
-  function go2(){if(!bgOn)return;wbGain=AC.createGain();wbGain.gain.value=0;wbGain.connect(AC.destination);wbSrc=AC.createBufferSource();wbSrc.buffer=wbBuf;wbSrc.loop=true;wbSrc.connect(wbGain);wbSrc.start();wbGain.gain.linearRampToValueAtTime(.2,AC.currentTime+1.5)}
+  function go2(){if(!bgOn)return;wbGain=AC.createGain();wbGain.gain.value=0;wbGain.connect(AC.destination);wbSrc=AC.createBufferSource();wbSrc.buffer=wbBuf;wbSrc.loop=true;wbSrc.connect(wbGain);wbSrc.start();wbGain.gain.linearRampToValueAtTime(BGV(),AC.currentTime+1.5)}
   if(wbBuf){go2();return}
   fetch(BGSRC).then(function(r){return r.arrayBuffer()}).then(function(ab){AC.decodeAudioData(ab,function(b){wbBuf=b;go2()},function(){if(bgOn)startSynth()})}).catch(function(){if(bgOn)startSynth()})}
 function stopBuf(){if(!wbGain)return;var g=wbGain,s=wbSrc;wbGain=null;wbSrc=null;g.gain.cancelScheduledValues(AC.currentTime);g.gain.setValueAtTime(g.gain.value,AC.currentTime);g.gain.linearRampToValueAtTime(0,AC.currentTime+.5);setTimeout(function(){try{s.stop();g.disconnect()}catch(e){}},700)}
@@ -254,10 +255,25 @@ function startMusic(){if(bgOn)return;bgOn=true;try{if(navigator.audioSession)nav
   if(usingBuf){startBuf();return}
   ensureBG();BG.volume=0;var p=BG.play();
   if(p&&p.then)p.then(watch).catch(function(e){if(e&&e.name==='NotAllowedError')bgOn=false;else useBuf()});
-  fadeTo(BG,.2,1500)}
+  fadeTo(BG,BGV(),1500)}
 function stopMusic(){stopSynth();stopBuf();if(!bgOn)return;bgOn=false;if(BG&&!usingBuf){var a=BG;fadeTo(a,0,500,function(){a.pause()})}}
 vb.onclick=function(e){e.stopPropagation();VO=!VO;vb.setAttribute('aria-pressed',VO);vb.textContent=VO?'\uD83D\uDD07 Stop music':'\uD83C\uDFB5 Play music';if(VO)startMusic();else stopMusic()};
-function go(i){clearTimeout(timer);if(i<0)i=0;if(i>=N)i=0;cur=i;sc.forEach(function(s,k){s.classList.toggle('on',k===i)});pg.forEach(function(p,k){p.classList.toggle('on',k<=i)});sc[i].scrollTop=0;typeAll(sc[i]);if(!RM&&i<N-1)timer=setTimeout(function(){go(i+1)},T[i])}
+/* voice-over: the voice decides when each page shows */
+var B=[0,9.2,27.8,35,56.1],VX=true,VOXok=false,VOX=new Audio();VOX.preload='auto';VOX.setAttribute('playsinline','');VOX.src='assets/voiceover.mp3';
+var xb=document.getElementById('xbtn');
+function vact(){return VX&&VOXok}
+function BGV(){return(VX&&VOXok&&!VOX.paused&&!VOX.ended)?.09:.2}
+function duck(){var v=BGV();try{if(BG&&!usingBuf&&bgOn)fadeTo(BG,v,700);if(wbGain)wbGain.gain.linearRampToValueAtTime(v,AC.currentTime+.7)}catch(e){}}
+function voiceStart(){if(!VX)return;try{VOX.currentTime=0;VOXok=true;var p=VOX.play();if(p&&p.catch)p.catch(function(){VOXok=false;duck();go(cur,true)})}catch(e){VOXok=false}}
+setInterval(function(){if(!vact()||VOX.paused)return;var t=VOX.currentTime,k=0,j;for(j=0;j<B.length;j++)if(t>=B[j])k=j;if(k!==cur)go(k,true)},100);
+VOX.addEventListener('ended',duck);
+xb.onclick=function(e){e.stopPropagation();VX=!VX;xb.setAttribute('aria-pressed',VX);xb.textContent=VX?'\uD83C\uDF99 Voice on':'\uD83C\uDF99 Voice off';var started=cv.classList.contains('gone');clearTimeout(timer);
+  if(VX){if(started){VOXok=true;VOX.currentTime=B[cur]+.02;var p=VOX.play();if(p&&p.catch)p.catch(function(){VOXok=false;go(cur,true)})}}
+  else{VOX.pause();if(started&&!RM&&cur<N-1)timer=setTimeout(function(){go(cur+1)},T[cur])}
+  setTimeout(duck,50)};
+function go(i,fv){clearTimeout(timer);if(i<0)i=0;if(i>=N)i=0;cur=i;sc.forEach(function(s,k){s.classList.toggle('on',k===i)});pg.forEach(function(p,k){p.classList.toggle('on',k<=i)});sc[i].scrollTop=0;typeAll(sc[i]);
+  if(!fv&&vact()){try{VOX.currentTime=B[i]+.02}catch(e){}if(VOX.paused){var p=VOX.play();if(p&&p.catch)p.catch(function(){})}setTimeout(duck,50)}
+  if(!RM&&i<N-1&&!vact())timer=setTimeout(function(){go(i+1)},T[i])}
 function firstTap(e){document.removeEventListener('click',firstTap,true);document.removeEventListener('keydown',firstTap,true);if(VO||(e.target&&e.target.closest&&e.target.closest('#vbtn')))return;VO=true;vb.setAttribute('aria-pressed',true);vb.textContent='\uD83D\uDD07 Stop music';startMusic()}
 document.addEventListener('click',firstTap,true);document.addEventListener('keydown',firstTap,true);
 document.getElementById('next').onclick=function(){go(cur+1)};
@@ -265,10 +281,10 @@ document.getElementById('prev').onclick=function(){go(cur-1)};
 var stg=document.getElementById('stage');
 stg.addEventListener('click',function(e){if(e.target.closest('button'))return;var r=stg.getBoundingClientRect();if(e.clientX-r.left<r.width*.3)go(cur-1);else go(cur+1)});
 addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
-function autoStart(){try{ensureBG();BG.volume=0;var p=BG.play();if(p&&p.then)p.then(function(){bgOn=true;watch();VO=true;vb.setAttribute('aria-pressed',true);vb.textContent='\uD83D\uDD07 Stop music';fadeTo(BG,.2,1500);document.removeEventListener('click',firstTap,true);document.removeEventListener('keydown',firstTap,true)}).catch(function(){})}catch(e){}}
+function autoStart(){try{ensureBG();BG.volume=0;var p=BG.play();if(p&&p.then)p.then(function(){bgOn=true;watch();VO=true;vb.setAttribute('aria-pressed',true);vb.textContent='\uD83D\uDD07 Stop music';fadeTo(BG,BGV(),1500);document.removeEventListener('click',firstTap,true);document.removeEventListener('keydown',firstTap,true)}).catch(function(){})}catch(e){}}
 var cv=document.getElementById('cover');
 (function(){var im=document.querySelectorAll('.scene img')[2]||document.querySelector('.scene img');if(im)document.getElementById('cvimg').src=im.src})();
-cv.onclick=function(){cv.classList.add('gone');setTimeout(function(){cv.style.display='none'},800);if(!VO){VO=true;vb.setAttribute('aria-pressed',true);vb.textContent='\uD83D\uDD07 Stop music';startMusic()}go(0)};
+cv.onclick=function(){voiceStart();cv.classList.add('gone');setTimeout(function(){cv.style.display='none'},800);if(!VO){VO=true;vb.setAttribute('aria-pressed',true);vb.textContent='\uD83D\uDD07 Stop music';startMusic()}go(0);setTimeout(duck,300)};
 autoStart();
 go(0);clearTimeout(timer);
 })();
